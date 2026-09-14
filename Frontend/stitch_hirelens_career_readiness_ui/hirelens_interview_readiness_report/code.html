@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+
+<html class="h-full bg-[#f8f9fb]" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HireLens — Interview Readiness Report (/report/rep_849201)</title>
+<!-- Google Fonts: Hanken Grotesk & Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Injected Tailwind Config -->
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-error": "#ffffff",
+            "on-surface": "#111c2d",
+            "tertiary": "#000623",
+            "primary-container": "#172033",
+            "primary-fixed": "#d9e2fc",
+            "background": "#f9f9ff",
+            "secondary": "#515f7a",
+            "surface-container-highest": "#d9e3fb",
+            "inverse-primary": "#bdc6e0",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#121b2e",
+            "inverse-on-surface": "#ecf0ff",
+            "on-secondary-fixed": "#0c1b33",
+            "surface-container-low": "#f0f3ff",
+            "on-tertiary": "#ffffff",
+            "on-background": "#111c2d",
+            "on-primary-container": "#7f879f",
+            "on-surface-variant": "#45474c",
+            "surface-variant": "#d9e3fb",
+            "on-secondary-container": "#53617c",
+            "on-secondary-fixed-variant": "#394761",
+            "error": "#ba1a1a",
+            "outline": "#76777d",
+            "on-tertiary-container": "#5280ff",
+            "secondary-fixed-dim": "#b8c7e6",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#dfe8ff",
+            "inverse-surface": "#273143",
+            "outline-variant": "#c6c6cd",
+            "surface-bright": "#f9f9ff",
+            "on-primary-fixed-variant": "#3e475b",
+            "surface-dim": "#d0daf2",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "primary": "#01081a",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "secondary-container": "#cfddfd",
+            "primary-fixed-dim": "#bdc6e0",
+            "surface": "#f9f9ff",
+            "secondary-fixed": "#d7e3ff",
+            "surface-container": "#e8eeff",
+            "surface-tint": "#555e74",
+            "tertiary-fixed": "#dbe1ff",
+            "on-tertiary-fixed-variant": "#003daa",
+            "tertiary-container": "#001b56",
+            "on-tertiary-fixed": "#00174c",
+            "error-container": "#ffdad6"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "gutter-mobile": "1rem",
+            "space-md": "0.75rem",
+            "space-xl": "2rem",
+            "max-width-content": "80rem",
+            "space-xs": "0.25rem",
+            "space-2xs": "0.125rem",
+            "space-sm": "0.5rem",
+            "space-2xl": "3rem",
+            "gutter-desktop": "1.5rem",
+            "space-base": "1rem",
+            "space-lg": "1.5rem"
+          },
+          fontFamily: {
+            "title-sm": ["Hanken Grotesk"],
+            "code-sm": ["Manrope"],
+            "headline-xl": ["Hanken Grotesk"],
+            "label-md": ["Manrope"],
+            "label-sm": ["Manrope"],
+            "body-lg": ["Manrope"],
+            "body-sm": ["Manrope"],
+            "display-lg": ["Hanken Grotesk"],
+            "headline-xl-mobile": ["Hanken Grotesk"],
+            "headline-md": ["Hanken Grotesk"],
+            "body-md": ["Manrope"],
+            "display-lg-mobile": ["Hanken Grotesk"]
+          },
+          fontSize: {
+            "title-sm": ["1.125rem", { lineHeight: "1.625rem", letterSpacing: "-0.01em", fontWeight: "600" }],
+            "code-sm": ["0.8125rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "500" }],
+            "headline-xl": ["2rem", { lineHeight: "2.5rem", letterSpacing: "-0.02em", fontWeight: "600" }],
+            "label-md": ["0.875rem", { lineHeight: "1.25rem", letterSpacing: "0.01em", fontWeight: "600" }],
+            "label-sm": ["0.75rem", { lineHeight: "1rem", letterSpacing: "0.02em", fontWeight: "600" }],
+            "body-lg": ["1rem", { lineHeight: "1.625rem", letterSpacing: "-0.005em", fontWeight: "400" }],
+            "body-sm": ["0.75rem", { lineHeight: "1.125rem", letterSpacing: "0.005em", fontWeight: "400" }],
+            "display-lg": ["3rem", { lineHeight: "3.5rem", letterSpacing: "-0.025em", fontWeight: "700" }],
+            "headline-xl-mobile": ["1.625rem", { lineHeight: "2.125rem", letterSpacing: "-0.015em", fontWeight: "600" }],
+            "headline-md": ["1.375rem", { lineHeight: "1.875rem", letterSpacing: "-0.015em", fontWeight: "600" }],
+            "body-md": ["0.875rem", { lineHeight: "1.375rem", letterSpacing: "0em", fontWeight: "400" }],
+            "display-lg-mobile": ["2.25rem", { lineHeight: "2.75rem", letterSpacing: "-0.02em", fontWeight: "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    /* Hairline aesthetic custom scrollbars */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f8f9fb;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #c6c6cd;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #76777d;
+    }
+  </style>
+</head>
+<body class="h-full bg-[#f8f9fb] text-on-surface font-body-md text-body-md antialiased flex overflow-hidden">
+<!-- ========================================================================= -->
+<!-- SideNavBar Component (Fixed 260px desktop drawer)                         -->
+<!-- ========================================================================= -->
+<aside class="w-[260px] flex-shrink-0 h-screen bg-surface-container-lowest border-r border-[#E4E7EC] flex flex-col justify-between z-30 select-none">
+<!-- Top Brand & Navigation Cluster -->
+<div class="flex flex-col">
+<!-- Logo Header Container -->
+<div class="h-20 px-6 border-b border-[#E4E7EC] flex items-center gap-3">
+<img alt="HireLens Brand Logo" class="h-9 w-auto object-contain rounded-md" src="https://lh3.googleusercontent.com/aida/AEtjO1U9OXvoqS2miru6zLgHSLsdZpa3SWptE33UQ9cx3-p-Nt8z4grb5xyxbbWuafUcnB_oCMZUFhzgCDTwtWpZtnnpImn6SVTkkDlwZrt_0xWxN97_EpM9oCtth9oQ_tjl5DWjrLvIZusaBk5Y4U0DJDeFOQmoaNMsV6QNEQhSsL7-E5MrGlQxwFxRgyyY3-yZVWbxdkxUtebMNnZtZCCDKRKcOACKYElTpblpQaFHmQB7XYJ5UnLARCqmFdzE"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-sm text-title-sm text-[#172033] tracking-tight">HireLens</span>
+<span class="text-[10px] font-label-sm font-semibold tracking-wider uppercase px-1.5 py-0.5 rounded bg-surface-container text-[#172033]/80 border border-[#E4E7EC]">PRO</span>
+</div>
+<span class="font-body-sm text-body-sm text-[#667085] leading-none mt-0.5">AI Interview Engine</span>
+</div>
+</div>
+<!-- Quick Action CTA -->
+<div class="px-4 pt-5 pb-3">
+<button class="w-full h-10 px-3.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-[#172033] border border-[#E4E7EC] flex items-center justify-between group transition duration-150 ease-in-out active:scale-[0.98]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#3B6FF5] text-lg" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-md text-label-md text-[#172033]">New Analysis</span>
+</div>
+<span class="text-[10px] font-label-sm px-1.5 py-0.5 rounded bg-[#3B6FF5]/10 text-[#3B6FF5] font-semibold tracking-wide">⌘K</span>
+</button>
+</div>
+<!-- Nav Items -->
+<nav class="px-3 space-y-1 mt-1">
+<!-- Overview -->
+<a class="flex items-center justify-between px-3 py-2 rounded-lg text-on-surface-variant hover:bg-[#F8F9FB] hover:text-on-surface transition-colors duration-150" href="#overview">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#667085] text-xl" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">Overview</span>
+</div>
+</a>
+<!-- New Analysis with Badge -->
+<a class="flex items-center justify-between px-3 py-2 rounded-lg text-on-surface-variant hover:bg-[#F8F9FB] hover:text-on-surface transition-colors duration-150" href="#new-analysis">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#667085] text-xl" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-md text-label-md">New Analysis</span>
+</div>
+<span class="px-1.5 py-0.5 text-[10px] font-label-sm font-semibold rounded bg-[#3B6FF5]/10 text-[#3B6FF5] border border-[#3B6FF5]/20">New</span>
+</a>
+<!-- My Reports (Active Flagship Item) -->
+<a class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-container text-[#172033] font-semibold border border-[#E4E7EC] shadow-sm transition-all duration-150" href="#my-reports">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#172033] text-xl" data-icon="assessment" data-weight="fill" style="font-variation-settings: 'FILL' 1;">assessment</span>
+<span class="font-label-md text-label-md text-[#172033]">My Reports</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-[#3B6FF5]"></span>
+</a>
+<!-- Profile -->
+<a class="flex items-center justify-between px-3 py-2 rounded-lg text-on-surface-variant hover:bg-[#F8F9FB] hover:text-on-surface transition-colors duration-150" href="#profile">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#667085] text-xl" data-icon="person">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</div>
+</a>
+<!-- Settings -->
+<a class="flex items-center justify-between px-3 py-2 rounded-lg text-on-surface-variant hover:bg-[#F8F9FB] hover:text-on-surface transition-colors duration-150" href="#settings">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#667085] text-xl" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</div>
+</a>
+</nav>
+</div>
+<!-- Bottom User Profile Card & Log Out -->
+<div class="p-4 border-t border-[#E4E7EC] bg-surface-container-lowest">
+<div class="p-2.5 rounded-xl border border-[#E4E7EC] bg-[#F8F9FB] flex items-center justify-between mb-2 shadow-sm">
+<div class="flex items-center gap-2.5 overflow-hidden">
+<div class="w-8 h-8 rounded-lg bg-[#172033] text-[#ffffff] font-title-sm text-xs flex items-center justify-center font-bold tracking-tight">
+            JD
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-xs font-semibold text-[#172033] truncate">John Doe</span>
+<span class="font-body-sm text-[11px] text-[#667085] truncate">john@example.com</span>
+</div>
+</div>
+<button class="text-[#667085] hover:text-[#172033] p-1 rounded transition-colors" title="Account menu">
+<span class="material-symbols-outlined text-base leading-none" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-1.5 text-xs text-[#667085] hover:text-error hover:bg-error-container/20 rounded-md transition-colors duration-150">
+<span class="material-symbols-outlined text-sm leading-none" data-icon="logout">logout</span>
+<span class="font-label-sm text-label-sm">Log Out</span>
+</button>
+</div>
+</aside>
+<!-- ========================================================================= -->
+<!-- Main Content Layout (Top Header Bar + Scrollable Workspace)              -->
+<!-- ========================================================================= -->
+<main class="flex-1 flex flex-col h-screen overflow-hidden">
+<!-- Top System Context Header -->
+<header class="h-16 px-8 bg-surface-container-lowest border-b border-[#E4E7EC] flex items-center justify-between flex-shrink-0 z-20">
+<!-- Left: Breadcrumb & Title Anchor -->
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 text-xs font-label-sm text-[#667085]">
+<span class="hover:text-[#172033] cursor-pointer transition-colors">My Reports</span>
+<span class="material-symbols-outlined text-xs text-outline-variant" data-icon="chevron_right">chevron_right</span>
+<span class="text-[#172033] font-medium flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            Frontend Developer — Stripe
+          </span>
+<span class="material-symbols-outlined text-xs text-outline-variant" data-icon="chevron_right">chevron_right</span>
+<span class="text-[#172033] font-semibold">Readiness Report</span>
+</div>
+</div>
+<!-- Right: Action Matrix -->
+<div class="flex items-center gap-3">
+<!-- Live Status Pill -->
+<div class="hidden sm:flex items-center gap-2 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200/80 text-[11px] font-label-sm text-emerald-800">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
+          Evaluation Complete
+        </div>
+<div class="h-4 w-px bg-[#E4E7EC] hidden sm:block"></div>
+<!-- Outline Secondary Action -->
+<button class="h-9 px-3.5 rounded-lg border border-[#E4E7EC] bg-surface-container-lowest hover:bg-[#F8F9FB] text-[#172033] font-label-md text-label-md flex items-center gap-1.5 transition duration-150 active:scale-[0.98]">
+<span class="material-symbols-outlined text-base text-[#667085]" data-icon="refresh">refresh</span>
+<span>New Analysis</span>
+</button>
+<!-- Primary Solid Navy Action -->
+<button class="h-9 px-4 rounded-lg bg-[#172033] hover:bg-[#26344D] active:bg-[#101726] text-[#ffffff] font-label-md text-label-md flex items-center gap-2 shadow-sm transition duration-150 active:scale-[0.98]">
+<span class="material-symbols-outlined text-base" data-icon="download">download</span>
+<span>Download Report (PDF)</span>
+</button>
+</div>
+</header>
+<!-- Scrollable Report Canvas -->
+<div class="flex-1 overflow-y-auto px-8 py-7 space-y-7">
+<!-- Report Title & Metadata Bar -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-2">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 text-[11px] font-code-sm font-medium tracking-wide uppercase bg-surface-container text-[#515f7a] rounded border border-[#E4E7EC]">
+              ID: REP-849201
+            </span>
+<span class="text-xs text-[#667085] flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+              Analyzed in 14.2s
+            </span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-[#111c2d] tracking-tight">Interview Readiness Report</h1>
+<p class="font-body-md text-body-md text-[#515f7a] mt-0.5">
+            Target Role: <strong class="font-semibold text-[#111c2d]">Senior Frontend Engineer</strong> • Generated Sep 3, 2026 • Stripe Core Checkout Team
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-[#667085] hover:text-[#111c2d] hover:bg-surface-container rounded-lg border border-[#E4E7EC] transition-colors" title="Share Report">
+<span class="material-symbols-outlined text-lg leading-none" data-icon="share">share</span>
+</button>
+<button class="p-2 text-[#667085] hover:text-[#111c2d] hover:bg-surface-container rounded-lg border border-[#E4E7EC] transition-colors" title="Bookmark">
+<span class="material-symbols-outlined text-lg leading-none" data-icon="bookmark_border">bookmark_border</span>
+</button>
+<button class="p-2 text-[#667085] hover:text-[#111c2d] hover:bg-surface-container rounded-lg border border-[#E4E7EC] transition-colors" title="Print Matrix">
+<span class="material-symbols-outlined text-lg leading-none" data-icon="print">print</span>
+</button>
+</div>
+</div>
+<!-- ===================================================================== -->
+<!-- SCORE HERO SECTION: Benchmark & Key Signals                           -->
+<!-- ===================================================================== -->
+<section class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] shadow-[0_1px_3px_0_rgba(23,32,51,0.04)] p-6 md:p-7 relative overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left: Big Score & Circular Readiness Visual -->
+<div class="lg:col-span-5 flex items-center gap-6 border-b lg:border-b-0 lg:border-r border-[#E4E7EC] pb-6 lg:pb-0 lg:pr-8">
+<div class="relative w-28 h-28 flex-shrink-0 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="42" stroke="#E4E7EC" stroke-width="8"></circle>
+<circle class="transition-all duration-1000 ease-out" cx="50" cy="50" fill="transparent" r="42" stroke="#16855B" stroke-dasharray="263.89" stroke-dashoffset="42.22" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center text-center">
+<span class="font-headline-xl text-3xl font-bold tracking-tight text-[#172033]">84%</span>
+<span class="text-[10px] font-label-sm uppercase tracking-wider text-[#667085]">Readiness</span>
+</div>
+</div>
+<div class="space-y-2">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-[#16855B]/10 text-[#16855B] border border-[#16855B]/20">
+<span class="material-symbols-outlined text-sm" data-icon="verified">verified</span>
+                Strong Match
+              </div>
+<p class="font-body-md text-xs text-[#515f7a] leading-relaxed">
+                Benchmark aligns within top 12th percentile of senior candidates interviewed for this grade at tier-1 fintech firms.
+              </p>
+</div>
+</div>
+<!-- Right: Analytical Narrative & Segmented KPI Badges -->
+<div class="lg:col-span-7 space-y-4">
+<p class="font-body-lg text-body-md text-[#172033] leading-relaxed">
+              Your experience aligns well with the majority of this role's core technical requirements, with a slight gap in <span class="font-medium text-[#B7791F] underline decoration-[#B7791F]/40 underline-offset-4">distributed system design</span> and <span class="font-medium text-[#B7791F] underline decoration-[#B7791F]/40 underline-offset-4">containerization</span>.
+            </p>
+<!-- Quick Summary stats: 4 Pill Badges -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+<div class="p-3 rounded-lg bg-[#F8F9FB] border border-[#E4E7EC]">
+<div class="text-xs text-[#667085] font-label-sm">Requirements</div>
+<div class="font-headline-md text-lg font-bold text-[#172033] mt-0.5 flex items-center gap-1">
+                  18 <span class="text-xs font-normal text-emerald-700">Matched</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-[#F8F9FB] border border-[#E4E7EC]">
+<div class="text-xs text-[#667085] font-label-sm">Identified Gaps</div>
+<div class="font-headline-md text-lg font-bold text-[#B7791F] mt-0.5 flex items-center gap-1">
+                  3 <span class="text-xs font-normal text-[#667085]">Minor</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-[#F8F9FB] border border-[#E4E7EC]">
+<div class="text-xs text-[#667085] font-label-sm">Tailored Questions</div>
+<div class="font-headline-md text-lg font-bold text-[#3B6FF5] mt-0.5 flex items-center gap-1">
+                  12 <span class="text-xs font-normal text-[#667085]">Curated</span>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-[#F8F9FB] border border-[#E4E7EC]">
+<div class="text-xs text-[#667085] font-label-sm">Action Plan</div>
+<div class="font-headline-md text-lg font-bold text-[#172033] mt-0.5 flex items-center gap-1">
+                  7-Day <span class="text-xs font-normal text-emerald-700">Ready</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===================================================================== -->
+<!-- Navigation Tabs for Report Sections                                   -->
+<!-- ===================================================================== -->
+<div class="border-b border-[#E4E7EC] flex items-center gap-1 overflow-x-auto no-scrollbar">
+<button class="flex items-center gap-2 px-4 py-3 text-xs font-label-md font-semibold text-[#172033] border-b-2 border-[#172033] whitespace-nowrap">
+<span>1. Overview &amp; Breakdown</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-3 text-xs font-label-md font-semibold text-[#667085] hover:text-[#172033] border-b-2 border-transparent hover:border-[#E4E7EC] whitespace-nowrap transition-colors">
+<span>2. Technical Questions</span>
+<span class="px-1.5 py-0.5 text-[10px] rounded-full bg-surface-container text-[#515f7a]">8</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-3 text-xs font-label-md font-semibold text-[#667085] hover:text-[#172033] border-b-2 border-transparent hover:border-[#E4E7EC] whitespace-nowrap transition-colors">
+<span>3. Behavioral Questions</span>
+<span class="px-1.5 py-0.5 text-[10px] rounded-full bg-surface-container text-[#515f7a]">5</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-3 text-xs font-label-md font-semibold text-[#667085] hover:text-[#172033] border-b-2 border-transparent hover:border-[#E4E7EC] whitespace-nowrap transition-colors">
+<span>4. Skill Gaps</span>
+<span class="px-1.5 py-0.5 text-[10px] rounded-full bg-amber-50 text-[#B7791F] border border-amber-200">3</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-3 text-xs font-label-md font-semibold text-[#667085] hover:text-[#172033] border-b-2 border-transparent hover:border-[#E4E7EC] whitespace-nowrap transition-colors">
+<span>5. 7-Day Plan</span>
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+</button>
+</div>
+<!-- ===================================================================== -->
+<!-- SECTION 1: Match Breakdown & Strengths vs Areas to Improve            -->
+<!-- ===================================================================== -->
+<section class="space-y-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-5 rounded-sm bg-[#172033]"></span>
+<h2 class="font-title-sm text-title-sm text-[#111c2d]">Match Breakdown &amp; Comparative Matrix</h2>
+</div>
+<span class="text-xs font-body-sm text-[#667085]">Evaluated against Stripe Engineering Ladder Level 4</span>
+</div>
+<!-- 4-Card Metric Breakdown Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-[#E4E7EC] shadow-[0_1px_2px_0_rgba(23,32,51,0.02)]">
+<div class="flex justify-between items-center text-xs text-[#667085] mb-2 font-label-sm">
+<span>Technical Skills</span>
+<span class="text-emerald-700 font-semibold">+6% vs benchmark</span>
+</div>
+<div class="flex items-baseline justify-between mb-2">
+<span class="font-headline-xl text-2xl font-bold text-[#172033]">88%</span>
+<span class="text-xs text-[#667085]">Weight: 40%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-emerald-600 rounded-full" style="width: 88%"></div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-[#E4E7EC] shadow-[0_1px_2px_0_rgba(23,32,51,0.02)]">
+<div class="flex justify-between items-center text-xs text-[#667085] mb-2 font-label-sm">
+<span>Experience &amp; Seniority</span>
+<span class="text-emerald-700 font-semibold">On Target</span>
+</div>
+<div class="flex items-baseline justify-between mb-2">
+<span class="font-headline-xl text-2xl font-bold text-[#172033]">82%</span>
+<span class="text-xs text-[#667085]">Weight: 25%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-[#3B6FF5] rounded-full" style="width: 82%"></div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-[#E4E7EC] shadow-[0_1px_2px_0_rgba(23,32,51,0.02)]">
+<div class="flex justify-between items-center text-xs text-[#667085] mb-2 font-label-sm">
+<span>Role Alignment</span>
+<span class="text-emerald-700 font-semibold">+3% vs benchmark</span>
+</div>
+<div class="flex items-baseline justify-between mb-2">
+<span class="font-headline-xl text-2xl font-bold text-[#172033]">85%</span>
+<span class="text-xs text-[#667085]">Weight: 20%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-[#172033] rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-[#E4E7EC] shadow-[0_1px_2px_0_rgba(23,32,51,0.02)]">
+<div class="flex justify-between items-center text-xs text-[#667085] mb-2 font-label-sm">
+<span>Relevant Projects</span>
+<span class="text-amber-700 font-semibold">Needs review</span>
+</div>
+<div class="flex items-baseline justify-between mb-2">
+<span class="font-headline-xl text-2xl font-bold text-[#172033]">80%</span>
+<span class="text-xs text-[#667085]">Weight: 15%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-[#B7791F] rounded-full" style="width: 80%"></div>
+</div>
+</div>
+</div>
+<!-- Two-Column Comparative Cards (Strengths vs Areas to Improve) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Strengths Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] p-5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-3.5 mb-3.5 border-b border-[#E4E7EC]">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-[#16855B]/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#16855B] text-sm font-bold" data-icon="check">check</span>
+</div>
+<h3 class="font-label-md text-label-md font-bold text-[#172033]">Core Strengths</h3>
+</div>
+<span class="text-[11px] font-label-sm text-[#16855B] font-semibold">4 Verified Signals</span>
+</div>
+<ul class="space-y-3">
+<li class="flex items-start gap-2.5 text-xs text-[#172033]">
+<span class="material-symbols-outlined text-[#16855B] text-base mt-0.5 flex-shrink-0" data-icon="check_circle">check_circle</span>
+<div>
+<span class="font-semibold">Strong React 18 &amp; concurrent rendering expertise:</span>
+<span class="text-[#515f7a] ml-1">Demonstrated architecture pattern in high-traffic checkout flows.</span>
+</div>
+</li>
+<li class="flex items-start gap-2.5 text-xs text-[#172033]">
+<span class="material-symbols-outlined text-[#16855B] text-base mt-0.5 flex-shrink-0" data-icon="check_circle">check_circle</span>
+<div>
+<span class="font-semibold">Proven REST &amp; GraphQL API architectural design:</span>
+<span class="text-[#515f7a] ml-1">Comprehensive data normalization and optimistic UI handling.</span>
+</div>
+</li>
+<li class="flex items-start gap-2.5 text-xs text-[#172033]">
+<span class="material-symbols-outlined text-[#16855B] text-base mt-0.5 flex-shrink-0" data-icon="check_circle">check_circle</span>
+<div>
+<span class="font-semibold">Direct experience leading component libraries &amp; design systems:</span>
+<span class="text-[#515f7a] ml-1">Figma tokens to headless Tailwind/Radix primitives.</span>
+</div>
+</li>
+<li class="flex items-start gap-2.5 text-xs text-[#172033]">
+<span class="material-symbols-outlined text-[#16855B] text-base mt-0.5 flex-shrink-0" data-icon="check_circle">check_circle</span>
+<div>
+<span class="font-semibold">Solid TypeScript typing &amp; interface design:</span>
+<span class="text-[#515f7a] ml-1">High-order generic abstractions with safe runtime validation.</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="mt-4 pt-3 border-t border-[#E4E7EC] flex items-center justify-between text-[11px] text-[#667085]">
+<span>Resume Signal Quality: High</span>
+<span class="text-emerald-700 font-medium">96% confidence score</span>
+</div>
+</div>
+<!-- Areas to Improve Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] p-5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-3.5 mb-3.5 border-b border-[#E4E7EC]">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-amber-50 flex items-center justify-center">
+<span class="material-symbols-outlined text-[#B7791F] text-sm font-bold" data-icon="warning">warning</span>
+</div>
+<h3 class="font-label-md text-label-md font-bold text-[#172033]">Areas to Improve</h3>
+</div>
+<span class="text-[11px] font-label-sm text-[#B7791F] font-semibold">3 Preparation Targets</span>
+</div>
+<ul class="space-y-3">
+<li class="flex items-start gap-2.5 text-xs text-[#172033]">
+<span class="w-2 h-2 rounded-full bg-[#B7791F] mt-1.5 flex-shrink-0"></span>
+<div>
+<span class="font-semibold">Limited evidence of Docker / Kubernetes deployment pipelines:</span>
+<span class="text-[#515f7a] ml-1">Crucial for Stripe's full-lifecycle ownership model.</span>
+</div>
+</li>
+<li class="flex items-start gap-2.5 text-xs text-[#172033]">
+<span class="w-2 h-2 rounded-full bg-[#B7791F] mt-1.5 flex-shrink-0"></span>
+<div>
+<span class="font-semibold">System design at petabyte scale needs review:</span>
+<span class="text-[#515f7a] ml-1">Focus on CDN caching policies, edge routing, and resilient fallback states.</span>
+</div>
+</li>
+<li class="flex items-start gap-2.5 text-xs text-[#172033]">
+<span class="w-2 h-2 rounded-full bg-[#B7791F] mt-1.5 flex-shrink-0"></span>
+<div>
+<span class="font-semibold">End-to-end testing with Playwright/Cypress could be emphasized:</span>
+<span class="text-[#515f7a] ml-1">Highlight visual regression audits and synthetic payment simulation.</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="mt-4 pt-3 border-t border-[#E4E7EC] flex items-center justify-between text-[11px] text-[#667085]">
+<span>Resolution effort: ~8-10 study hours</span>
+<span class="text-[#B7791F] font-medium">Addressed in 7-Day Plan</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ===================================================================== -->
+<!-- SECTION 2: Interactive Technical Interview Questions (Accordion)      -->
+<!-- ===================================================================== -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-5 rounded-sm bg-[#3B6FF5]"></span>
+<h2 class="font-title-sm text-title-sm text-[#111c2d]">Interactive Technical Questions</h2>
+</div>
+<span class="text-xs font-label-sm text-[#3B6FF5] hover:underline cursor-pointer">View all 8 questions →</span>
+</div>
+<div class="space-y-3">
+<!-- Question 01: Expanded State -->
+<div class="bg-surface-container-lowest rounded-xl border-2 border-[#172033]/15 shadow-sm overflow-hidden transition-all duration-200">
+<!-- Header Clickable -->
+<div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 cursor-pointer hover:bg-[#F8F9FB] transition-colors border-b border-[#E4E7EC]">
+<div class="space-y-1.5">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#3B6FF5]/10 text-[#3B6FF5] border border-[#3B6FF5]/20">
+                    React Performance
+                  </span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container text-[#515f7a]">
+                    Difficulty: Intermediate
+                  </span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                    Relevance: Very High
+                  </span>
+</div>
+<h3 class="font-title-sm text-base text-[#172033]">
+                  Question 01: How would you optimize the performance of a React application experiencing layout thrashing and re-renders?
+                </h3>
+</div>
+<div class="flex items-center gap-3 self-end md:self-center">
+<span class="text-xs text-[#667085] font-code-sm">Expected Answer: 4 mins</span>
+<span class="material-symbols-outlined text-[#172033] transform rotate-180" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- Expanded Body Breakdown -->
+<div class="p-6 bg-[#F8F9FB] space-y-4">
+<!-- Why this is asked -->
+<div class="p-3.5 bg-surface-container-lowest rounded-lg border border-[#E4E7EC]">
+<div class="flex items-center gap-2 text-xs font-label-md font-bold text-[#172033] mb-1">
+<span class="material-symbols-outlined text-sm text-[#3B6FF5]" data-icon="psychology">psychology</span>
+                  Why this is asked
+                </div>
+<p class="text-xs text-[#515f7a] leading-relaxed">
+                  "The job description emphasizes high-frequency real-time dashboard updates with thousands of live ledger items. Interviewers want to test your understanding of the browser rendering pipeline, forced synchronous layouts, and React reconciliation limits."
+                </p>
+</div>
+<!-- Strong Answer Key Points -->
+<div class="p-3.5 bg-surface-container-lowest rounded-lg border border-[#E4E7EC]">
+<div class="flex items-center gap-2 text-xs font-label-md font-bold text-[#172033] mb-1.5">
+<span class="material-symbols-outlined text-sm text-emerald-600" data-icon="checklist">checklist</span>
+                  Strong Answer Key Points
+                </div>
+<ul class="text-xs text-[#515f7a] space-y-1.5 list-disc list-inside leading-relaxed">
+<li><strong class="text-[#172033]">Reconciliation &amp; Virtual DOM:</strong> Explain how state colocation prevents re-render bubbling up to root context providers.</li>
+<li><strong class="text-[#172033]">Memoization boundaries:</strong> Prudent application of <code class="font-code-sm px-1 py-0.5 bg-[#F8F9FB] rounded border text-[#172033]">useMemo</code>, <code class="font-code-sm px-1 py-0.5 bg-[#F8F9FB] rounded border text-[#172033]">useCallback</code>, and <code class="font-code-sm px-1 py-0.5 bg-[#F8F9FB] rounded border text-[#172033]">React.memo</code> to maintain referential stability.</li>
+<li><strong class="text-[#172033]">Layout thrashing prevention:</strong> Batch DOM reads before writes; leverage CSS transforms rather than top/left repositioning.</li>
+<li><strong class="text-[#172033]">Virtualization &amp; Windowing:</strong> Offload offscreen elements using tools like <code class="font-code-sm px-1 py-0.5 bg-[#F8F9FB] rounded border text-[#172033]">react-window</code> or TanStack Virtual.</li>
+</ul>
+</div>
+<!-- Suggested Preparation -->
+<div class="p-3.5 bg-surface-container-lowest rounded-lg border border-[#E4E7EC] flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-[#172033]">
+<span class="material-symbols-outlined text-sm text-[#B7791F]" data-icon="lightbulb">lightbulb</span>
+<span><strong>Actionable Preparation:</strong> Audit a heavy table component using Chrome Performance Tab to capture Layout shifts and Long Tasks.</span>
+</div>
+<button class="px-2.5 py-1 text-xs font-label-sm font-semibold rounded bg-[#172033] text-white hover:bg-[#26344D] transition-colors">
+                  Practice Answer
+                </button>
+</div>
+</div>
+</div>
+<!-- Question 02: Collapsed State -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 cursor-pointer hover:bg-[#F8F9FB] transition-colors shadow-sm">
+<div class="space-y-1">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container text-[#515f7a] border border-[#E4E7EC]">
+                  TypeScript
+                </span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-container text-[#515f7a]">
+                  Difficulty: Intermediate
+                </span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                  Relevance: High
+                </span>
+</div>
+<h3 class="font-title-sm text-base text-[#172033]">
+                Question 02: Explain how TypeScript discriminated unions improve state management safety compared to optional properties.
+              </h3>
+</div>
+<div class="flex items-center gap-3 self-end md:self-center">
+<span class="text-xs text-[#667085] font-code-sm">Expected Answer: 3 mins</span>
+<span class="material-symbols-outlined text-[#667085]" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ===================================================================== -->
+<!-- SECTION 3: Skill Gaps Matrix                                          -->
+<!-- ===================================================================== -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-5 rounded-sm bg-[#B7791F]"></span>
+<h2 class="font-title-sm text-title-sm text-[#111c2d]">Skill Gaps Matrix</h2>
+</div>
+<span class="text-xs font-body-sm text-[#667085]">3 Priority action items detected</span>
+</div>
+<!-- Clean Data Table Container -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] overflow-hidden shadow-sm">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-[#F8F9FB] border-b border-[#E4E7EC] text-[11px] font-label-sm uppercase tracking-wider text-[#667085]">
+<th class="py-3 px-4 font-semibold">Skill</th>
+<th class="py-3 px-4 font-semibold">Category</th>
+<th class="py-3 px-4 font-semibold">Importance</th>
+<th class="py-3 px-4 font-semibold">Current Evidence</th>
+<th class="py-3 px-4 font-semibold">Actionable Recommendation</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[#E4E7EC] text-xs text-[#172033]">
+<!-- Row 1 -->
+<tr class="hover:bg-[#F8F9FB] transition-colors">
+<td class="py-3.5 px-4 font-semibold text-[#172033] whitespace-nowrap">
+                    TypeScript Generics
+                  </td>
+<td class="py-3.5 px-4 text-[#515f7a]">
+                    Language
+                  </td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-50 text-red-700 border border-red-200">High</span>
+</td>
+<td class="py-3.5 px-4 text-[#667085]">
+                    Limited evidence in resume
+                  </td>
+<td class="py-3.5 px-4 text-[#515f7a] font-medium">
+                    Review advanced conditional types &amp; utility types before coding session
+                  </td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-[#F8F9FB] transition-colors">
+<td class="py-3.5 px-4 font-semibold text-[#172033] whitespace-nowrap">
+                    Docker &amp; CI/CD
+                  </td>
+<td class="py-3.5 px-4 text-[#515f7a]">
+                    DevOps
+                  </td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-amber-50 text-amber-800 border border-amber-200">Medium</span>
+</td>
+<td class="py-3.5 px-4 text-[#667085]">
+                    No evidence mentioned
+                  </td>
+<td class="py-3.5 px-4 text-[#515f7a] font-medium">
+                    Containerize a sample Next.js app and write a GitHub Actions workflow
+                  </td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-[#F8F9FB] transition-colors">
+<td class="py-3.5 px-4 font-semibold text-[#172033] whitespace-nowrap">
+                    System Design &amp; Caching
+                  </td>
+<td class="py-3.5 px-4 text-[#515f7a]">
+                    Architecture
+                  </td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-50 text-red-700 border border-red-200">High</span>
+</td>
+<td class="py-3.5 px-4 text-[#667085]">
+                    Partial evidence
+                  </td>
+<td class="py-3.5 px-4 text-[#515f7a] font-medium">
+                    Study Redis caching patterns, CDN edge caching, and browser cache invalidation
+                  </td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- ===================================================================== -->
+<!-- SECTION 4: 7-Day Day-Wise Preparation Plan (Timeline & Checkboxes)    -->
+<!-- ===================================================================== -->
+<section class="space-y-4 pb-12">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<span class="w-2 h-5 rounded-sm bg-[#16855B]"></span>
+<h2 class="font-title-sm text-title-sm text-[#111c2d]">7-Day Day-Wise Preparation Plan</h2>
+</div>
+<div class="flex items-center gap-3 text-xs">
+<span class="text-[#667085]">Progress: <strong class="text-[#172033]">2 of 14 tasks finished (14%)</strong></span>
+<div class="w-24 h-2 bg-[#E4E7EC] rounded-full overflow-hidden">
+<div class="h-full bg-emerald-600 rounded-full" style="width: 14%"></div>
+</div>
+</div>
+</div>
+<!-- Timeline Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Day 1 Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] p-5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="text-[11px] font-label-sm font-bold uppercase tracking-wider text-[#16855B]">Day 01 • Active</span>
+<span class="text-[11px] font-code-sm text-[#667085]">Est. 2.5 hrs</span>
+</div>
+<h3 class="font-label-md text-sm font-bold text-[#172033] mb-3">
+                JavaScript &amp; TypeScript Deep Dive
+              </h3>
+<!-- Checkbox items -->
+<div class="space-y-2.5 text-xs">
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input checked="" class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#667085] line-through">Review closures &amp; event loop</span>
+</label>
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input checked="" class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#667085] line-through">Async/await error handling patterns</span>
+</label>
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#172033] font-medium">Advanced TypeScript conditional types</span>
+</label>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-[#E4E7EC] flex items-center justify-between text-[11px]">
+<span class="text-[#667085]">2/3 Completed</span>
+<button class="text-[#3B6FF5] hover:underline font-semibold">Launch Sandbox</button>
+</div>
+</div>
+<!-- Day 2 Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] p-5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="text-[11px] font-label-sm font-bold uppercase tracking-wider text-[#515f7a]">Day 02 • Tomorrow</span>
+<span class="text-[11px] font-code-sm text-[#667085]">Est. 3 hrs</span>
+</div>
+<h3 class="font-label-md text-sm font-bold text-[#172033] mb-3">
+                React Core &amp; Architecture
+              </h3>
+<div class="space-y-2.5 text-xs">
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#172033]">Concurrent features &amp; Suspense boundaries</span>
+</label>
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#172033]">Custom hooks for data synchronization</span>
+</label>
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#172033]">State machine patterns in checkout funnels</span>
+</label>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-[#E4E7EC] flex items-center justify-between text-[11px]">
+<span class="text-[#667085]">0/3 Completed</span>
+<span class="text-[#667085]">Scheduled</span>
+</div>
+</div>
+<!-- Day 3 Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-[#E4E7EC] p-5 shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="text-[11px] font-label-sm font-bold uppercase tracking-wider text-[#515f7a]">Day 03</span>
+<span class="text-[11px] font-code-sm text-[#667085]">Est. 3 hrs</span>
+</div>
+<h3 class="font-label-md text-sm font-bold text-[#172033] mb-3">
+                Frontend System Design
+              </h3>
+<div class="space-y-2.5 text-xs">
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#172033]">State management tradeoffs at scale</span>
+</label>
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#172033]">Micro-frontends &amp; dynamic bundle splitting</span>
+</label>
+<label class="flex items-start gap-2 cursor-pointer select-none">
+<input class="mt-0.5 rounded border-[#D0D5DD] text-[#172033] focus:ring-0" type="checkbox"/>
+<span class="text-[#172033]">Reliable offline sync &amp; indexedDB caching</span>
+</label>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-[#E4E7EC] flex items-center justify-between text-[11px]">
+<span class="text-[#667085]">0/3 Completed</span>
+<span class="text-[#667085]">Scheduled</span>
+</div>
+</div>
+</div>
+<!-- Preview Strip for Days 4-7 -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+<div class="p-3 bg-surface-container-lowest rounded-lg border border-[#E4E7EC] flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center text-[10px] font-label-sm text-[#667085]">
+<span>DAY 04</span>
+<span>2.0 hrs</span>
+</div>
+<div class="font-label-md text-xs font-semibold text-[#172033] mt-1">DevOps, Docker &amp; CI/CD</div>
+</div>
+<span class="text-[10px] text-[#667085] mt-2">2 Exercises</span>
+</div>
+<div class="p-3 bg-surface-container-lowest rounded-lg border border-[#E4E7EC] flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center text-[10px] font-label-sm text-[#667085]">
+<span>DAY 05</span>
+<span>2.5 hrs</span>
+</div>
+<div class="font-label-md text-xs font-semibold text-[#172033] mt-1">E2E Testing &amp; Playwright</div>
+</div>
+<span class="text-[10px] text-[#667085] mt-2">3 Exercises</span>
+</div>
+<div class="p-3 bg-surface-container-lowest rounded-lg border border-[#E4E7EC] flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center text-[10px] font-label-sm text-[#667085]">
+<span>DAY 06</span>
+<span>2.0 hrs</span>
+</div>
+<div class="font-label-md text-xs font-semibold text-[#172033] mt-1">Stripe Behavioral &amp; Leadership</div>
+</div>
+<span class="text-[10px] text-[#667085] mt-2">5 STAR Stories</span>
+</div>
+<div class="p-3 bg-surface-container-lowest rounded-lg border border-[#E4E7EC] flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center text-[10px] font-label-sm text-[#667085]">
+<span>DAY 07</span>
+<span>3.0 hrs</span>
+</div>
+<div class="font-label-md text-xs font-semibold text-[#172033] mt-1">Full Mock Simulation</div>
+</div>
+<span class="text-[10px] text-[#16855B] font-medium mt-2">Final Evaluation</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>
