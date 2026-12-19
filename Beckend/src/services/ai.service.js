@@ -79,6 +79,7 @@ async function generateInterviewReport({resume, selfDescription, jobDescription}
 
     const prompt = `Generate a deeply personalized interview report using ONLY the candidate material and job description below.
 
+                        Keep the summary under 55 words. Use short titles, one concise sentence per evidence or guidance field, at most 3 priority skill gaps, and two short tasks per day.
                         Non-negotiable quality rules:
                         - Return exactly 4 core strengths, 3 improvement areas, 3 technical questions, 3 behavioral questions, and a 7-day plan numbered 1 through 7 with at least 2 concrete tasks per day.
                         - The summary must name actual candidate evidence and actual role requirements; it must not be reusable generic advice.
@@ -93,9 +94,10 @@ async function generateInterviewReport({resume, selfDescription, jobDescription}
 `
 
     const response = await generateContentWithRetry({
-    model: "gemini-3.5-flash",
+    model: process.env.REPORT_MODEL || "gemini-3.1-flash-lite",
     contents: prompt,
     config: {
+        thinkingConfig: { thinkingLevel: "MINIMAL" },
         responseMimeType: "application/json",
        responseJsonSchema: z.toJSONSchema(interviewReportSchema),
         temperature: 0.2,
